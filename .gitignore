@@ -1,0 +1,4 @@
+node_modules
+.env
+list_models.js
+.DS_Store
