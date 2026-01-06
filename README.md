@@ -2,6 +2,10 @@
 
 This is a backend microservice that generates customer-friendly email templates using Gemini AI. It is built with Node.js and Express.
 
+<img width="1738" height="912" alt="Screenshot 2026-01-06 231150" src="https://github.com/user-attachments/assets/c76c8ef1-50e7-4996-ba14-eeb8bac3df74" />
+
+
+
 ## Features
 - Modular Architecture (Controller-Service pattern)
 - Integration with Google Gemini AI
@@ -74,7 +78,4 @@ The prompt is designed to be direct and structured to ensure consistency.
 - **Tone Instruction**: We pass the `tone` variable to guide the AI's style (e.g., "Professional", "Friendly").
 - **Constraint**: We added "Keep it concise and professional" to preventing the AI from generating overly long or hallucinated content.
 
-## Deliverables
-- GitHub link.
-- README with instructions and sample API response.
-# generate-email
+
